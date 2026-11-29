@@ -24,14 +24,6 @@ This page collects my reading responses, writing, and practical work for the cou
 - [Technical Assignment 2]({{ '/essay/technical-assignment-2.html' | relative_url }})
 - [Technical Assignment 3]({{ '/essay/technical-assignment-3.html' | relative_url }})
 
-## Practical exercises
-
-This section will document three selected classroom exercises, including what I made, how I made it, and what I learned. Items will be linked here when their reflections are ready.
-
-## Teaching and collaboration
-
-A lesson plan and reflection from the student-led pedagogical assignment will be added later in the semester.
-
 ---
 
 [← Return to homepage]({{ '/' | relative_url }})
