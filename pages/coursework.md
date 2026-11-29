@@ -18,6 +18,12 @@ This page collects my reading responses, writing, and practical work for the cou
 - [Blog Post 3: Generative AI and Critical Making]({{ '/essay/blog-post-3.html' | relative_url }})
 - [Annotated Bibliography: Air Pollution, Mapping, and Digital Humanities]({{ '/essay/annotated-bibliography.html' | relative_url }})
 
+## Technical assignments
+
+- [Technical Assignment 1: Creative Mapping (StoryMap)]({{ '/essay/technical-assignment-1.html' | relative_url }})
+- [Technical Assignment 2]({{ '/essay/technical-assignment-2.html' | relative_url }})
+- [Technical Assignment 3]({{ '/essay/technical-assignment-3.html' | relative_url }})
+
 ## Practical exercises
 
 This section will document three selected classroom exercises, including what I made, how I made it, and what I learned. Items will be linked here when their reflections are ready.
