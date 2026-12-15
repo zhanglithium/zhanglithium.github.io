@@ -1,5 +1,5 @@
 ---
-title: Technical Assignment 2: Text Analysis with Voyant
+title: "Technical Assignment 2: Text Analysis with Voyant"
 order: 9
 part: Assignments
 ---
