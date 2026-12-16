@@ -1,9 +1,7 @@
-/* Warm beige portfolio palette (no blue theme) */
 html { background: #F6F1E9; }
 body { background: #F6F1E9; color: #302A24; }
 .essay-navbar { background: #F6F1E9; border-bottom: 1px solid #DED1C2; }
 
-/* Wider essay layout — preserved from your existing custom styles */
 main#maincontent > .container.my-5:has(#scrolly) {
     max-width: 1380px;
 }
@@ -15,7 +13,6 @@ main#maincontent > .container.my-5:has(#scrolly) {
     margin-right: auto;
 }
 
-/* GitHub-style font — preserved */
 :root {
     --cb-font-family-base: -apple-system, BlinkMacSystemFont,
         "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif;
@@ -35,14 +32,12 @@ body { font-family: var(--cb-font-family-base); }
     #scrolly .essay-main { width: 100%; }
 }
 
-/* Reduce spacing between page title and essay title — preserved */
 #scrolly #page-title { margin-bottom: 0 !important; }
 #scrolly #page-title + .row.step { margin-top: 0 !important; }
 #scrolly #page-title + .row.step .essay-main > h2:first-child {
     margin-top: 0.75rem !important;
 }
 
-/* Portfolio homepage — only affects the new homepage. */
 .szp-home {
     --szp-ink: #302A24;
     --szp-muted: #73675B;
@@ -214,7 +209,6 @@ body { font-family: var(--cb-font-family-base); }
 }
 
 
-/* Research image integration — October 2026 */
 .szp-research-intro { max-width: 50rem; color: var(--szp-muted); margin-bottom: 1.6rem; }
 .szp-feature-block { margin: 1.2rem 0 1.8rem; }
 .szp-research-figure {
