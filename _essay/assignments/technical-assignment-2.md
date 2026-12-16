@@ -7,11 +7,11 @@ part: Assignments
 
 I used Voyant to analyze the article *An Environmental Justice Analysis of British Air Quality* by Mitchell and Dorling (2003). The most frequent words are NO₂ (88), air (80), environmental (74), quality (64), and pollution (53). Other keywords include poverty, age, justice, and households. However, I noticed that some terms are separated into individual words, such as "air quality," "environmental justice," and "car ownership." These terms have specific meanings as phrases. This is one limitation I observed during the analysis.
 
-![](/assets/img/voyant_cirrus.png)
+<img src="/assets/img/voyant_cirrus.png" style="width: 80%;">
 
 *Figure 1. Word cloud generated using Cirrus.*
 
-![](/assets/img/voyant_links.png)
+<img src="/assets/img/voyant_links.png" style="width: 80%;">
 
 *Figure 2. Word co-occurrence network generated using Links.*
 
