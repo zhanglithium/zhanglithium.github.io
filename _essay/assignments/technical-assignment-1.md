@@ -1,4 +1,3 @@
-
 ---
 title: "Technical Assignment 1: Creative Mapping with StoryMapJS"
 order: 8
