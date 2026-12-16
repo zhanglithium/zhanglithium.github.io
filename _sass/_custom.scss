@@ -6,7 +6,7 @@
     --cb-surface-300: #F6F1E9;
     --cb-navbar-bg: #F6F1E9;
     --cb-navbar-text: #302A24;
-    --cb-footer-bg: #F6F1E9;
+    --cb-footer-bg: #292C30;
     --cb-navbar-border: #DED1C2;
     --cb-btn-close-filter: none;
 }
@@ -19,6 +19,12 @@ html, body, #everything, #maincontent, #scrolly {
 .essay-navbar {
     background: var(--bs-body-bg);
     border-bottom: 1px solid var(--cb-navbar-border);
+}
+
+body > footer {
+    background-color: var(--cb-footer-bg) !important;
+    min-height: 160px;
+    flex-shrink: 0;
 }
 
 main#maincontent > .container.my-5:has(#scrolly) {
