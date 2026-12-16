@@ -5,7 +5,7 @@ part: Assignments
 ---
 
 
-I used Voyant to analyze the article *An Environmental Justice Analysis of British Air Quality* by Mitchell and Dorling (2003). The most frequent words are NO₂ (88), air (80), environmental (74), quality (64), and pollution (53). Other keywords include poverty, age, justice, and households. However, I noticed that some terms are separated into individual words, such as "air quality," "environmental justice," and "car ownership." These terms have specific meanings as phrases. This is one limitation I observed during the analysis.
+I used Voyant to analyze the article *An Environmental Justice Analysis of British Air Quality* by Mitchell and Dorling (2003). The most frequent words are NO<sub>2</sub> (88), air (80), environmental (74), quality (64), and pollution (53). Other keywords include poverty, age, justice, and households. However, I noticed that some terms are separated into individual words, such as "air quality," "environmental justice," and "car ownership." These terms have specific meanings as phrases. This is one limitation I observed during the analysis.
 
 <img src="/assets/img/voyant_cirrus.png" style="width: 80%;">
 
