@@ -16,8 +16,7 @@
   <section class="szp-hero" aria-labelledby="szp-hero-title"
     style="--szp-hero-image-column: {{ page.hero.image.column_size | default: '0.95fr' | escape }};">
     <div class="szp-hero-copy">
-      <p class="szp-kicker">{{ page.hero.label | escape }}</p>
-      <h1 id="szp-hero-title">{{ page.hero.name | escape }} <span>{{ page.hero.headline | escape }}</span></h1>
+      <h1 id="szp-hero-title">{{ page.hero.name }} <span>{{ page.hero.headline }}</span></h1>
       <p class="szp-lead">{{ page.hero.lead | escape }}</p>
       <p class="szp-description">{{ page.hero.description | escape }}</p>
       <div class="szp-actions">
