@@ -1,6 +1,25 @@
-html { background: #F6F1E9; }
-body { background: #F6F1E9; color: #302A24; }
-.essay-navbar { background: #F6F1E9; border-bottom: 1px solid #DED1C2; }
+:root {
+    --bs-body-bg: #F6F1E9;
+    --bs-body-color: #302A24;
+    --cb-surface-100: #F6F1E9;
+    --cb-surface-200: #F6F1E9;
+    --cb-surface-300: #F6F1E9;
+    --cb-navbar-bg: #F6F1E9;
+    --cb-navbar-text: #302A24;
+    --cb-footer-bg: #F6F1E9;
+    --cb-navbar-border: #DED1C2;
+    --cb-btn-close-filter: none;
+}
+
+html, body, #everything, #maincontent, #scrolly {
+    background: var(--bs-body-bg);
+    color: var(--bs-body-color);
+}
+
+.essay-navbar {
+    background: var(--bs-body-bg);
+    border-bottom: 1px solid var(--cb-navbar-border);
+}
 
 main#maincontent > .container.my-5:has(#scrolly) {
     max-width: 1380px;
