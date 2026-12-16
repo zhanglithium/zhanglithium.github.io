@@ -14,7 +14,7 @@ hero:
 
   image:
     file: "/assets/img/la_triptych_omi_eon_tropomi.png"
-    alt: "Triptych comparing OMI, EON, and TROPOMI NO2 over Los Angeles"
+    alt: "Triptych comparing OMI, EON, and TROPOMI NO<sub>2</sub> over Los Angeles"
     caption_title: "OMI, EON, and TROPOMI over Los Angeles."
     caption: "This triptych shows how EON reconstructs finer spatial detail between coarse OMI observations and high-resolution TROPOMI observations. July 2, 2025 (local time)."
 
@@ -38,24 +38,24 @@ about:
 
 research:
   heading: "Environmental inequality over time"
-  introduction: "My current project uses EON to reconstruct finer-scale NO₂ over Los Angeles and examine how pollution inequality changes across time. The two figures below show relative inequality by poverty, income–race, and race/ethnicity."
+  introduction: "My current project uses EON to reconstruct finer-scale NO<sub>2</sub> over Los Angeles and examine how pollution inequality changes across time. The two figures below show relative inequality by poverty, income–race, and race/ethnicity."
   inequality_figures:
     - file: "/assets/img/la_relative_inequality_2004_2025.png"
-      alt: "Relative NO2 inequality over Los Angeles from 2004 to 2025 for poverty and income-race inequality"
-      title: "Relative NO₂ inequality, 2004–2025."
-      caption: "Relative poverty inequality and income-race inequality both increase over time, while annual mean NO₂ declines."
+      alt: "Relative NO<sub>2</sub> inequality over Los Angeles from 2004 to 2025 for poverty and income-race inequality"
+      title: "Relative NO<sub>2</sub> inequality, 2004–2025."
+      caption: "Relative poverty inequality and income-race inequality both increase over time, while annual mean NO<sub>2</sub> declines."
     - file: "/assets/img/la_race_ethnicity_relative_inequality_2004_2025.png"
-      alt: "Race and ethnicity relative NO2 inequality over Los Angeles from 2004 to 2025"
-      title: "Race and ethnicity relative NO₂ inequality, 2004–2025."
+      alt: "Race and ethnicity relative NO<sub>2</sub> inequality over Los Angeles from 2004 to 2025"
+      title: "Race and ethnicity relative NO<sub>2</sub> inequality, 2004–2025."
       caption: "Relative inequality remains positive for all four groups compared with non-Hispanic White residents."
   research_cards:
-    - heading: "Historical NO₂ Reconstruction"
-      text: "EON learns from OMI and TROPOMI to reconstruct finer-scale NO₂ patterns for earlier years when only coarser observations were available."
+    - heading: "Historical NO<sub>2</sub> Reconstruction"
+      text: "EON learns from OMI and TROPOMI to reconstruct finer-scale NO<sub>2</sub> patterns for earlier years when only coarser observations were available."
     - heading: "Urban Air Pollution"
       text: "The Los Angeles case study highlights strong within-city variability, especially in central and eastern parts of the basin."
     - heading: "Environmental Inequality"
-      text: "Using fixed 2020 tract boundaries and demographics, I compare long-term NO₂ inequality across poverty, income-race, and race/ethnicity groupings."
-  method_note: "Method note: 2004 covers October–December only. The long-term inequality figures use fixed 2020 tract boundaries and demographics. The dashed line in the inequality plots shows annual mean EON NO₂ TVCD, not population-weighted NO₂."
+      text: "Using fixed 2020 tract boundaries and demographics, I compare long-term NO<sub>2</sub> inequality across poverty, income-race, and race/ethnicity groupings."
+  method_note: "Method note: 2004 covers October–December only. The long-term inequality figures use fixed 2020 tract boundaries and demographics. The dashed line in the inequality plots shows annual mean EON NO<sub>2</sub> TVCD, not population-weighted NO<sub>2</sub>."
 
 dh_practice:
   heading: "Digital methods and critical making"
