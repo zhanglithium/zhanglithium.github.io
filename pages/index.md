@@ -33,7 +33,7 @@ hero:
 
 about:
   heading: "About me"
-  text: "I am a PhD researcher at the University of Virginia. My research focuses on atmospheric chemistry, satellite remote sensing, machine learning, and environmental inequality."
+  text: "I am a PhD researcher at the University of Virginia with research interests in atmospheric chemistry, satellite remote sensing, and machine learning. My research focuses on advancing satellite observations to improve our understanding of urban air quality, long-term changes in atmospheric composition, and inequalities in air pollution exposure. I develop deep learning methods to enhance the spatial resolution of satellite observations and investigate atmospheric processes across spatial and temporal scales. I am particularly interested in integrating atmospheric science, Earth observations, and artificial intelligence to address environmental challenges. Beyond research, I am passionate about interdisciplinary collaboration, scientific communication, teaching, and making scientific data more accessible."
   link_text: "More about my research"
 
 research:
