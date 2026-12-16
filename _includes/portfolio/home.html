@@ -1,3 +1,4 @@
+
 <div class="szp-home">
   <div class="szp-topline">
     <span class="szp-overline">ATMOSPHERIC SCIENCE <span aria-hidden="true">/</span> DIGITAL HUMANITIES</span>
@@ -53,13 +54,13 @@
     <div class="szp-section-meta">02 / RESEARCH</div>
     <div>
       <h2 id="szp-research-heading">{{ page.research.heading | escape }}</h2>
-      <p class="szp-research-intro">{{ page.research.introduction | escape }}</p>
+      <p class="szp-research-intro">{{ page.research.introduction }}</p>
 
       <div class="szp-figure-grid">
       {% for figure in page.research.inequality_figures %}
         <figure class="szp-research-figure">
           <img src="{{ figure.file | relative_url }}" alt="{{ figure.alt | escape }}">
-          <figcaption><strong>{{ figure.title | escape }}</strong> {{ figure.caption | escape }}</figcaption>
+          <figcaption><strong>{{ figure.title }}</strong> {{ figure.caption }}</figcaption>
         </figure>
       {% endfor %}
       </div>
@@ -68,13 +69,13 @@
       {% for item in page.research.research_cards %}
         <article class="szp-tile">
           <span class="szp-tile-index">0{{ forloop.index }}</span>
-          <h3>{{ item.heading | escape }}</h3>
-          <p>{{ item.text | escape }}</p>
+          <h3>{{ item.heading }}</h3>
+          <p>{{ item.text }}</p>
         </article>
       {% endfor %}
       </div>
 
-      <p class="szp-small szp-method-note">{{ page.research.method_note | escape }}</p>
+      <p class="szp-small szp-method-note">{{ page.research.method_note }}</p>
     </div>
   </section>
 
