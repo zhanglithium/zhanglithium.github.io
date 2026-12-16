@@ -1,19 +1,18 @@
 ---
-# SIXUAN'S HOMEPAGE — SIMPLE EDITING AREA
-# Edit the text and numbers below. Do not edit the template file.
+# HOMEPAGE
 layout: page-full-width
-title: "Sixuan Zhang — Seeing the Atmosphere"
+title: "EON — Enhanced OMI NO<sub>2</sub>"
 permalink: /
 
 # 1. MAIN HOMEPAGE (left text + right picture)
 hero:
-  label: "RESEARCH · MAPPING · DIGITAL METHODS"
-  name: "Sixuan Zhang"
-  headline: "— Seeing the Atmosphere"
-  lead: "Satellite observations, machine learning, and the spatial stories of air pollution."
-  description: "I explore how digital methods can reconstruct and visualize historical patterns of atmospheric nitrogen dioxide (NO₂), and how those maps can inform questions about environmental inequality."
-  primary_button: "Explore my research"
-  secondary_link: "View DH coursework"
+  label: ""
+  name: "EON"
+  headline: "Enhanced OMI NO<sub>2</sub>"
+  lead: "Sixuan Zhang | PhD researcher at the University of Virginia"
+  description: "My research uses satellite remote sensing and machine learning to study air pollution and environmental inequality over time."
+  primary_button: "Research"
+  secondary_link: "Coursework"
 
   # RIGHT-SIDE HOMEPAGE PICTURE — CHANGE THESE SETTINGS
   image:
@@ -37,9 +36,9 @@ hero:
 
 # 2. ABOUT SECTION
 about:
-  heading: "Understanding the atmosphere across scales."
-  text: "My research connects satellite remote sensing and machine learning to study the spatial and historical patterns of air pollution. I am particularly interested in how observations at different resolutions shape the questions we can ask about cities and communities."
-  link_text: "More about my work"
+  heading: "About me"
+  text: "I am a PhD researcher at the University of Virginia. My research focuses on atmospheric chemistry, satellite remote sensing, machine learning, and environmental inequality."
+  link_text: "More about my research"
 
 # 3. RESEARCH SECTION
 research:
@@ -81,8 +80,8 @@ coursework:
   text: "Blog posts, critical readings, an annotated bibliography, and practical experiments from the course are collected in a separate space."
   button: "Open coursework"
 footer:
-  left: "Sixuan Zhang · Seeing the Atmosphere"
-  right: "Built with CB-Essay and GitHub Pages"
+  left: "Sixuan Zhang"
+  right: "University of Virginia"
 ---
 
 {% include portfolio/home.html %}
