@@ -1,5 +1,5 @@
 ---
-title: "Technical Assignment 3: Air Pollution Inequality Observed through Satellite Remote Sensing"
+title: "Technical Assignment 3: Zotero collection"
 order: 10
 part: Assignments
 ---
