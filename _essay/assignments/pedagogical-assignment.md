@@ -15,7 +15,7 @@ part: Assignments
 ### Learning Objectives
 
 - Understand the basic functions of StoryMapJS.
-- Learn about StoryMapJS as an alternative to ArcGIS StoryMaps.
+- Explore StoryMapJS as a free and open-source tool for long-term research projects.
 - Learn how to tell stories with maps, text, and images.
 - Create and publish a StoryMapJS project.
 - Learn how to add a StoryMap to a CB-Essay website.
@@ -24,6 +24,7 @@ part: Assignments
 ### Session Schedule
 
 | Time | Activity | Instructor |
+| --- | --- | --- |
 | 5 min | Introduce the workshop and its learning objectives. | Niamh |
 | 5 min | Show an example of ArcGIS StoryMaps, introduce the advantages and limitations. | Sixuan |
 | 5 min | Introduce Knight Lab, StoryMapJS, and its basic functions. | Niamh |
