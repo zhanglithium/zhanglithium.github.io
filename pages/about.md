@@ -6,11 +6,11 @@ permalink: /about.html
 
 # About
 
-My work focuses on **satellite remote sensing, machine learning, and atmospheric nitrogen dioxide (NO₂)**. I am interested in the possibilities and limitations of reconstructing historical pollution patterns from observations at different spatial resolutions.
+My work focuses on **satellite remote sensing, machine learning, and atmospheric nitrogen dioxide (NO<sub>2</sub>)**. I am interested in the possibilities and limitations of reconstructing historical pollution patterns from observations at different spatial resolutions.
 
 ## Research interests
 
-My research uses satellite observations and computational methods to investigate NO₂ patterns over cities and across time. One motivation is to explore the potential for understanding historical urban air pollution inequality, while recognizing that modeled column measurements are not the same as measured personal exposure.
+My research uses satellite observations and computational methods to investigate NO<sub>2</sub> patterns over cities and across time. One motivation is to explore the potential for understanding historical urban air pollution inequality, while recognizing that modeled column measurements are not the same as measured personal exposure.
 
 ## Digital humanities practice
 
