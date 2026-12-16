@@ -78,10 +78,10 @@ body { font-family: var(--cb-font-family-base); }
 .szp-shortcuts a { font-size: 0.84rem; font-weight: 600; text-decoration: none; }
 .szp-shortcuts a:hover, .szp-inline-link:hover, .szp-link:hover { color: var(--szp-accent); }
 .szp-hero {
-    padding: clamp(3rem, 7vw, 6.25rem) 0 clamp(3rem, 6vw, 5rem);
+    padding: 3rem 0;
     display: grid;
-    grid-template-columns: minmax(0, 1.05fr) minmax(0, var(--szp-hero-image-column, 0.95fr));
-    gap: clamp(2rem, 5vw, 5rem);
+    grid-template-columns: 1fr 1.3fr;
+    gap: 2rem;
     align-items: center;
 }
 .szp-kicker { margin: 0 0 1.2rem; color: var(--szp-accent); }
@@ -94,7 +94,12 @@ body { font-family: var(--cb-font-family-base); }
     line-height: 1.12;
     letter-spacing: -0.045em;
 }
-.szp-hero h1 span { display: block; font-weight: 520; letter-spacing: -0.04em; }
+.szp-hero h1 span {
+    display: block;
+    font-size: 0.55em;
+    font-weight: 500;
+    margin-top: 0.5rem;
+}
 .szp-lead { max-width: 33rem; font-size: clamp(1.08rem, 1.7vw, 1.35rem); font-weight: 570; line-height: 1.5; margin-bottom: 1rem; }
 .szp-description { max-width: 38rem; color: var(--szp-muted); line-height: 1.75; margin-bottom: 2rem; }
 .szp-actions { display: flex; align-items: center; gap: 1.4rem; flex-wrap: wrap; }
@@ -133,13 +138,18 @@ body { font-family: var(--cb-font-family-base); }
 .szp-hero-figure figcaption { margin-top: .75rem; color: var(--szp-muted); font-size: .88rem; text-align: left; line-height: 1.6; }
 .szp-hero-figure figcaption strong { color: var(--szp-ink); font-weight: 700; }
 .szp-section {
-    padding: clamp(2.75rem, 5vw, 4.6rem) 0;
+    padding: 3rem 0;
     border-top: 1px solid var(--szp-line);
     display: grid;
-    grid-template-columns: minmax(145px, .25fr) minmax(0, 1fr);
-    gap: clamp(1.5rem, 5vw, 5rem);
+    grid-template-columns: 160px 1fr;
+    gap: 1.5rem;
 }
-.szp-section-meta { color: var(--szp-accent); padding-top: .6rem; }
+.szp-section-meta {
+    color: var(--szp-accent);
+    font-size: 1.05rem;
+    letter-spacing: 0.03em;
+    padding-top: 0.4rem;
+}
 .szp-home .szp-section h2, .szp-home .szp-coursework-banner h2 {
     font-family: inherit;
     font-weight: 670;
