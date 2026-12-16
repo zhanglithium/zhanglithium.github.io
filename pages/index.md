@@ -14,7 +14,7 @@ hero:
   primary_button: "Research"
   secondary_link: "Coursework"
 
-  # RIGHT-SIDE HOMEPAGE PICTURE — CHANGE THESE SETTINGS
+  # RIGHT-SIDE HOMEPAGE PICTURE
   image:
     file: "/assets/img/la_triptych_omi_eon_tropomi.png"
     alt: "Triptych comparing OMI, EON, and TROPOMI NO2 over Los Angeles"
